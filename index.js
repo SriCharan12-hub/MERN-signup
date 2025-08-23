@@ -7,7 +7,7 @@ import router from "./routes/userroutes.js";
 const app = express()
 dotenv.config()
 app.use(express.json())
-app.use(cors())
+app.use(cors());
 app.use('/api',router)
 const port = process.env.port 
 const mongo_uri=process.env.mongo_uri
